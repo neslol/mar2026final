@@ -1,0 +1,34 @@
+@ServerApi_HostAddress = http://localhost:5272
+
+GET {{ServerApi_HostAddress}}/products
+Accept: application/json
+
+###
+
+POST {{ServerApi_HostAddress}}/products
+Content-Type: application/json
+
+{
+	"name": "Keyboard",
+	"price": 499.95,
+	"imageUrl": "https://picsum.photos/300/200",
+	"description": "Mekanisk tastatur"
+}
+
+###
+
+PUT {{ServerApi_HostAddress}}/products/1
+Content-Type: application/json
+
+{
+	"name": "Keyboard Pro",
+	"price": 649.95,
+	"imageUrl": "https://picsum.photos/300/201",
+	"description": "Opdateret model"
+}
+
+###
+
+DELETE {{ServerApi_HostAddress}}/products/1
+
+###
